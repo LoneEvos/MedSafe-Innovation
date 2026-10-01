@@ -5,10 +5,10 @@
 const ENDPOINT = "https://openrouter.ai/api/v1/chat/completions";
 const TIMEOUT_MS = 30000;
 
-// Model is configurable via env; default to a capable multimodal model so the
-// same one works for both text and image (label) reads.
+// Model is configurable via env. OpenRouter's free router selects a free model
+// compatible with each request, including multimodal label reads.
 export const OPENROUTER_MODEL =
-  process.env.OPENROUTER_MODEL ?? "openai/gpt-4o";
+  process.env.OPENROUTER_MODEL ?? "openrouter/free";
 
 // OpenAI-style message content: a plain string, or parts (for vision).
 export type ChatMessage = {

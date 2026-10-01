@@ -85,6 +85,7 @@ Create a `.env` file with:
 ```env
 DATABASE_URL="your-supabase-postgres-connection-string"
 OPENROUTER_API_KEY="your-openrouter-api-key"
+OPENROUTER_MODEL="openrouter/free"
 ```
 
 > Use the Supabase **connection pooler** URL (port 6543) for the app, and the **direct** URL (port 5432) for migrations.
