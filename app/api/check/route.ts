@@ -3,6 +3,9 @@ import { checkInteractions } from "@/lib/interactions";
 import { explainInteractions, analyzeRegimen } from "@/lib/llm";
 import { displayName } from "@/lib/displayName";
 
+// Allow time for a slow AI reply plus one retry (lib/openrouter.ts).
+export const maxDuration = 60;
+
 const DISCLAIMER =
   "Educational tool only — not medical advice. Always consult your doctor or pharmacist.";
 

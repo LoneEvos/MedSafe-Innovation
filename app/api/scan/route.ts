@@ -1,6 +1,9 @@
 import { NextRequest, NextResponse } from "next/server";
 import { extractMedsFromImage } from "@/lib/vision";
 
+// Allow time for a slow AI reply plus one retry (lib/openrouter.ts).
+export const maxDuration = 60;
+
 const MAX_BYTES = 10 * 1024 * 1024; // 10 MB
 
 // POST /api/scan  (multipart/form-data with an "image" file)
